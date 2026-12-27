@@ -1,4 +1,4 @@
-"""Controlled validation of the toy model (Figs. 1-2, Table 2, Table A.1): both legs and all consumers over the grid
+"""Controlled validation of the toy model (Figs. 1-2, Table 3, Table A.1): both legs and all consumers over the grid
 ladder, the cross-unit experiments and the kernel variant; predicted exponents are fixed in the code. Writes
 results/controlled/diagnostic_matrix.json."""
 from __future__ import annotations

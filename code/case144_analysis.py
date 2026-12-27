@@ -1,4 +1,4 @@
-"""The 144-case constant-multiplier test (Fig. 5, Table 4 lower half, Table S8): methods OR, CW and OW under the
+"""The 144-case constant-multiplier test (Fig. 5, Table 5 lower half, Table S10): methods OR, CW and OW under the
 four information conditions, scoring against the fault table, and the two budget sweeps. Reads data/case144/,
 writes results/case144/."""
 from __future__ import annotations

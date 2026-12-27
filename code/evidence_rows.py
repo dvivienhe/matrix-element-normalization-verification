@@ -1,4 +1,4 @@
-"""Evidence rows of the 27-case mixed-error set (Table 4, upper half): probe readings, level and slope rows,
+"""Evidence rows of the 27-case mixed-error set (Table 5, upper half): probe readings, level and slope rows,
 methods OR / CW / OW with interval projections (HiGHS, cross-checked against the closed form) and scoring.
 Run as a program it writes results/evidence_rows/; analyse_states.py imports it for the Solcore states."""
 from __future__ import annotations

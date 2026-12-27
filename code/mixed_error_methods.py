@@ -1,4 +1,4 @@
-"""Six-method layered scoring of the 27-case mixed-error set (Fig. S1, Table S5): truth audit, B1n numerical
+"""Six-method layered scoring of the 27-case mixed-error set (Fig. S1, Table S7): truth audit, B1n numerical
 interface audit, P split and P' guards on top of mixed_error_set.py. Run as a program it writes
 results/mixed_error_set/; evidence_rows.py imports it."""
 from __future__ import annotations

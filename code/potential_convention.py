@@ -1,4 +1,4 @@
-"""Cell-averaged versus node-sampled potential in the controlled finite-difference well (Table S4): dipole and
+"""Cell-averaged versus node-sampled potential in the controlled finite-difference well (Table S6): dipole and
 derivative-form readings on the grid ladder and their convergence orders. Writes results/potential_convention/."""
 from __future__ import annotations
 

@@ -1,0 +1,29 @@
+{
+ "description": "Sum of the inter-period transfer rates of the historical device calculation (eight-band k.p, 300 K) at fixed input, before and after the normalization correction of the transfer matrix element.",
+ "units": {
+  "grid_step_nm": "nm",
+  "transition_energy_meV": "meV",
+  "rate_sum_before": "s^-1",
+  "rate_sum_after": "s^-1"
+ },
+ "rows": [
+  {
+   "grid_step_nm": 0.4,
+   "transition_energy_meV": 263.6754371162071,
+   "rate_sum_before": 76174579831.73251,
+   "rate_sum_after": 476091123948.32794
+  },
+  {
+   "grid_step_nm": 0.2,
+   "transition_energy_meV": 272.16265745118307,
+   "rate_sum_before": 26679511523.22855,
+   "rate_sum_after": 666987788080.7134
+  },
+  {
+   "grid_step_nm": 0.1,
+   "transition_energy_meV": 282.9101986741434,
+   "rate_sum_before": 5007163526.283683,
+   "rate_sum_after": 500716352628.368
+  }
+ ]
+}

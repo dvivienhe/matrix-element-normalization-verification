@@ -1,4 +1,4 @@
-"""Evidence rows on Solcore's shipped state arrays (Fig. 6, Table 5): adapter errors, OR / CW / OW and the
+"""Evidence rows on Solcore's shipped state arrays (Fig. 6, Table 6): adapter errors, OR / CW / OW and the
 corrected adapter against the analytic finite-box reference. Reads data/solcore/, writes results/solcore_interface/."""
 from __future__ import annotations
 

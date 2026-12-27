@@ -1,4 +1,4 @@
-"""Optical, transfer and counting references computed independently of any device simulator (Fig. 4, Table 3,
+"""Optical, transfer and counting references computed independently of any device simulator (Fig. 4, Table 4,
 Tables A.2-A.3): analytic continuum reference, discrete consumers, valence-basis assertions. Writes results/reference/."""
 from pathlib import Path
 import argparse,csv,hashlib,json,os,platform,sys
